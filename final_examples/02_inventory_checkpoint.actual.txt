@@ -1,0 +1,5 @@
+Inventory checkpoint.
+42
+You used Butterscotch Pie.
+6
+Checkpoint complete.

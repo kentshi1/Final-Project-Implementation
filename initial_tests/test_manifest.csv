@@ -1,0 +1,15 @@
+id,input_file,expected_file,category,comparison
+T01,T01_exp_positive.asm,T01_exp_positive.expected.txt,arithmetic,exact
+T02,T02_hurt_negative.asm,T02_hurt_negative.expected.txt,arithmetic,exact
+T03,T03_lv_multiply.asm,T03_lv_multiply.expected.txt,arithmetic,exact
+T04,T04_bitwise_and.asm,T04_bitwise_and.expected.txt,logic,exact
+T05,T05_bitwise_or.asm,T05_bitwise_or.expected.txt,logic,exact
+T06,T06_bitwise_xor.asm,T06_bitwise_xor.expected.txt,logic,exact
+T07,T07_immediate_sign.asm,T07_immediate_sign.expected.txt,immediate,exact
+T08,T08_save_load.asm,T08_save_load.expected.txt,memory,exact
+T09,T09_spare_zero_branch.asm,T09_spare_zero_branch.expected.txt,control-flow,exact
+T10,T10_talk_nonzero_branch.asm,T10_talk_nonzero_branch.expected.txt,control-flow,exact
+T11,T11_use_valid_items.asm,T11_use_valid_items.expected.txt,io,exact
+T12,T12_invalid_register.asm,T12_invalid_register.expected.txt,invalid,contains
+T13,T13_undefined_label.asm,T13_undefined_label.expected.txt,invalid,contains
+T14,T14_unaligned_memory.asm,T14_unaligned_memory.expected.txt,invalid,contains
